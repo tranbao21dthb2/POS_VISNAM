@@ -22,7 +22,7 @@ Hệ thống POS (Point of Sale) đơn giản với React và ASP.NET Core 8, h�
 
 #### 1. Clone repository
 ```bash
-git clone <repository-url>
+git clone <https://github.com/tranbao21dthb2/POS_VISNAM.git>
 cd POS_VISNAM
 ```
 
