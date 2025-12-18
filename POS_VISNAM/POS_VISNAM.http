@@ -1,0 +1,6 @@
+@POS_VISNAM_HostAddress = http://localhost:5036
+
+GET {{POS_VISNAM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
